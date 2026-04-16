@@ -1,0 +1,62 @@
+.student-assignments-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  max-width: 600px;
+  margin: 2rem auto 3rem auto;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.12);
+}
+
+.student-assignment-list {
+  list-style: none;
+  padding: 0;
+}
+
+.student-assignment-item {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.student-view-btn,
+.student-close-btn {
+  background: #2d7bb6;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 5px;
+  margin-right: 0.7rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.student-download-link {
+  color: #2d7bb6;
+  margin-left: 0.5rem;
+  text-decoration: underline;
+}
+
+.student-upload-label {
+  display: block;
+  margin-top: 0.7rem;
+}
+
+.student-viewer-modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.student-viewer-content {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  max-width: 90vw;
+  max-height: 90vh;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.18);
+  position: relative;
+}

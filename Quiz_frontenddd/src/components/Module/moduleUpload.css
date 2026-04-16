@@ -1,0 +1,29 @@
+.module-upload-modal {
+  background: #853f3f;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 4px 24px rgba(44, 62, 80, 0.12);
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.module-upload-input {
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.6rem 0.1rem;
+  border-radius: 6px;
+  border: 1px solid #bfc9d1;
+  font-size: 1rem;
+  background: #618cc4;
+}
+.module-upload-success {
+  color: #1a48b6;
+  background: #4BB543;
+  padding: 8px 16px;
+  border-radius: 5px;
+  margin-top: 1rem;
+  text-align: center;
+}
